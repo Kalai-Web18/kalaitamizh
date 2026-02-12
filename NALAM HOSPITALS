@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>NALAM HOSPITALS</title>
+        <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/023/955/271/original/hospital-icon-design-illustration-vector.jpg">
+        
+    </head>
+    <body bgcolor="black" style="color:aliceblue">
+        <center><h1 class="son">NALAM HOSPITALS </h1>
+        <p>YOURS HEALTH! OUR PROMISE❤️</p></center>
+        <hr>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dignissimos consequuntur, dolorum aliquid nihil, sequi, eum nam incidunt ratione quos quia quaerat? Cum iste, dicta, iure quod magni libero laborum fugit ipsa quae quos molestias accusamus velit corrupti. Ad praesentium voluptatibus blanditiis perspiciatis fugit eius id inventore magnam ipsam reiciendis cum error at quisquam officia modi totam eveniet exercitationem illo, optio ea iusto veritatis suscipit. Voluptates suscipit vitae deleniti aliquam! Harum culpa repellat unde? Eius sunt nesciunt temporibus accusantium voluptatibus id eveniet inventore tenetur earum deleniti commodi, cumque culpa, beatae perferendis dolores aut! Expedita doloremque possimus aliquam vel dolores! Magni, iste.</p>
+        <center>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQij-sW-D12K0DquhXeKp4zz5JAj4fEYlwahg&s/ "width=300px>
+        <h1>Free Doctor Consultation | Free checkup </h1>
+        </center>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, placeat deserunt dignissimos aperiam natus qui doloremque repellat excepturi laboriosam unde debitis minus ipsum provident ut recusandae perferendis error quia. Inventore?</p>
+        <hr>
+        <center>
+          <img src="https://static.vecteezy.com/system/resources/thumbnails/036/372/442/small/hospital-building-with-ambulance-emergency-car-on-cityscape-background-cartoon-illustration-vector.jpg"
+         <div><h3><a href="https://www.nalamhospitalcbe.com/"> CLICK HERE </a><br></h3></div>
+        </center>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos minima rem ea animi temporibus deserunt?</p>
+        <hr>
+        <center>
+            <h2>contact</h2>
+            <h3>440764 |nalamhospitals@gmail.com </h3>
+            <h2> 7th street sulur,covai</h2>
+        </center>
+        <center><a href="reg.html">Registration</a></center>
+    </BODY>
+</html>
